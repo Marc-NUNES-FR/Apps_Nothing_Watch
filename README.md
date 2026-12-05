@@ -1,5 +1,7 @@
 # App_test_Noth
 
+> 🇫🇷 | [🇬🇧](README.en.md) | [🇪🇸](README.es.md) | [🇧🇷](README.pt.md) | [🇩🇪](README.de.md) | [🇨🇳](README.zh.md) | [🇸🇪](README.sv.md) | [🇰🇷](README.ko.md) | [🇺🇦](README.uk.md)
+
 **Repository pour créer plusieurs applications pour Nothing Watch Pro 2** utilisant [cmf-watch-sdk](https://github.com/InukaAsith/cmf-watch-sdk).
 
 ## 📁 Structure du projet
